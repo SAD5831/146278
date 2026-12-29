@@ -3,7 +3,7 @@ from datetime import datetime, timezone, timedelta
 
 # ===== 只改这里：代码、名称、止损价 =====
 WATCH = {
-    "600536": {"name": "中国软件", "stop": 29.25},
+    "600536": {"name": "中国软件", "stop": 999},
     # "510880": {"name": "上证红利ETF", "stop": 2.80},
     # "601360": {"name": "三六零", "stop": 9.52},
    # "002268": {"name": "电科网安", "stop": 9.52},
